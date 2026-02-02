@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: radial-gradient(circle at top left, #1b2a44, #020617);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Center container */
+.wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Glass effect box */
+.input-box {
+    position: relative;
+    width: 520px;
+}
+
+/* Textarea styling */
+textarea {
+    width: 100%;
+    height: 170px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 14px;
+    color: #e5e7eb;
+    font-size: 20px;
+    resize: none;
+    outline: none;
+    backdrop-filter: blur(8px);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.05);
+}
+
+textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 26px;
+}
+
+/* Character counter */
+.count {
+    position: absolute;
+    bottom: -35px;
+    right: 5px;
+    font-size: 22px;
+    color: rgba(255, 255, 255, 0.75);
+    transition: color 0.3s ease;
+}
+
+/* Warning states */
+.count.warn {
+    color: #facc15;
+}
+
+.count.danger {
+    color: #ef4444;
+}
